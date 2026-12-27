@@ -1,0 +1,60 @@
+{
+  "schema": "local-inference-tuning/1",
+  "mode": "offline_advisory_only",
+  "default_min_relative_gain": 0.05,
+  "profiles": [
+    {
+      "id": "stock8",
+      "state": "comparison_reference",
+      "scope": "one matched mixed cohort"
+    },
+    {
+      "id": "candidate16",
+      "state": "experimental_scope_only",
+      "scope": "matched mixed exact cases 6/6; request rate -0.2308%; not generalized superiority"
+    },
+    {
+      "id": "LONG750",
+      "state": "scoped_candidate",
+      "ceiling": 786432,
+      "actual": 758067,
+      "checks": "39/39",
+      "scope": "staged retrieval/revision"
+    },
+    {
+      "id": "LONG1M",
+      "state": "scoped_candidate",
+      "ceiling": 1048576,
+      "actual": 1024329,
+      "checks": "52/52",
+      "scope": "staged retrieval/revision"
+    },
+    {
+      "id": "joint_high_width_long",
+      "state": "HOLD",
+      "scope": "not demonstrated in supplied aggregate"
+    }
+  ],
+  "search": {
+    "strategy": "MAELSTROM-inspired bounded seeded perturbation, one dimension or declared factor design, holdout and retained negatives",
+    "status": "method_not_benchmark_claim",
+    "no_unattended_mutation": true,
+    "planner": "planner.py, seeded breadth-first neighborhood of grid steps, capped and deduplicated; incumbent first"
+  },
+  "metrics": {
+    "output_e2e": "sum(output_tokens)/sum(nonoverlapping request seconds)",
+    "decode": "sum(output_tokens)/sum(decode-only seconds)",
+    "draft": "sum(accepted draft tokens)/sum(request seconds)",
+    "semantic_goodput": "3600*distinct verified successes/full elapsed workflow seconds including failures and waits"
+  },
+  "gate": [
+    "fresh_telemetry",
+    "same_conditions",
+    "rollback_verified",
+    "exact_candidate",
+    "full_workflow_boundary",
+    "holdout",
+    "minimum_gain"
+  ],
+  "decision": "HOLD/REJECT/GO_TO_REVIEW only"
+}

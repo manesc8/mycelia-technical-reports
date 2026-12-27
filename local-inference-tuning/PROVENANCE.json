@@ -1,0 +1,11 @@
+{
+  "source": "Beyond Tokens per Second v0.1.0 approved report candidate; de-identified aggregate only",
+  "aggregate_sha256": {
+    "long.csv": "C1F5731C41098BE48CA7901E168BE2392D75CDD62D2C00A42C33DC29F20A3657",
+    "mixed.csv": "3E681065E423C4472C17B6CBA8CBE2B1BFDA29A06FDD1E7AB91749504F018552",
+    "peak.csv": "84EC37312FF09617FCC70C25D95C7F927498964C310F28E93A352D5CD77E3B2E",
+    "width.csv": "890B8891192AC8666596299FE0A2EDCA603E89D436E82C03E18D634E176B6686"
+  },
+  "limitations": "Historical selected scopes, no raw trace or causal inference, no claim of generalization or joint qualification. Rule gates and synthetic examples are proposed methodological artifacts.",
+  "published_report": "https://github.com/manesc8/mycelia-technical-reports/tree/68c6bcc70a4f14851a38b7cce60f8e11e6a4f5db"
+}

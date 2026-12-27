@@ -1,0 +1,13 @@
+{
+  "fresh_telemetry": true,
+  "same_conditions": true,
+  "rollback_verified": true,
+  "candidate_correct": true,
+  "full_workflow_boundary": true,
+  "holdout": true,
+  "stock_successes": 10,
+  "candidate_successes": 10,
+  "stock_workflow_s": 100,
+  "candidate_workflow_s": 90,
+  "example_kind": "synthetic illustrative only"
+}

@@ -1,0 +1,6 @@
+{
+  "candidate_correct": true,
+  "full_workflow_boundary": false,
+  "holdout": false,
+  "example_kind": "historical aggregate; measured request interval only; not full workflow or independently established telemetry/rollback from distributed aggregate"
+}
