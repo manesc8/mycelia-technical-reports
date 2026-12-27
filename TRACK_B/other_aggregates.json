@@ -1,0 +1,49 @@
+{
+  "reader_timing": {
+    "direct_s": 8.69819149999239,
+    "index_s": 2.191914800001541,
+    "relative_reduction_pct": 74.80033866806153,
+    "paired_statuses": 8
+  },
+  "wire_transport": {
+    "raw_bytes": 11063,
+    "wire_bytes": 4199,
+    "reduction_pct": 62.04465334900118,
+    "exact_responses": 2
+  },
+  "synthetic_transport": {
+    "raw": 104549,
+    "wire": 20101,
+    "saving_pct": 80.7736085471884,
+    "exact_roundtrip": 40,
+    "ipc_exact": 24,
+    "paired_diff_ms": 1.3732000000000006
+  },
+  "sim_descriptive": {
+    "primary_n": 15,
+    "excluded_D": 3,
+    "independent_lineages": 3,
+    "shared_heldout": 16,
+    "C_vs_B_pct": 13.890343362571755,
+    "C_vs_noop_pct": 9.672620164809631
+  },
+  "observational_backfill": {
+    "families": 3,
+    "rows": 4,
+    "same_context_counts": [
+      2,
+      1,
+      1
+    ],
+    "incompatible_counts": [
+      2,
+      3,
+      3
+    ]
+  },
+  "handoff": {
+    "prepare_calls": 1,
+    "resume_calls": 0,
+    "scope": "local report work unit only"
+  }
+}

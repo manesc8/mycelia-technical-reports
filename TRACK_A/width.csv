@@ -1,0 +1,5 @@
+width,cache_condition,n,aggregate_e2e,observed_cache_tokens
+W14,cold/cold,2,249.9356744506794,"[0, 0]"
+W14,cold/reused,2,229.3140300593214,"[0, 521]"
+W16,cold/cold,2,261.555250962071,"[0, 0]"
+W16,cold/reused,2,232.7507510032288,"[0, 521]"

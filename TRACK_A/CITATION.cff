@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite this report."
+title: "Beyond Tokens per Second: A resource-bounded evaluation of local language-model inference"
+version: "0.1.0"
+type: article
+license: CC-BY-4.0
+# Original recompute.py is separately MIT-licensed.
+authors:
+  - family-names: "Manescotto"
+    given-names: "Matteo"
+    orcid: "https://orcid.org/0009-0000-3467-5864"
+# DOI and repository URL unassigned; no invented identifier.

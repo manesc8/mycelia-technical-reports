@@ -1,2 +1,14 @@
-# mycelia-technical-reports
-MYCELIA | Technical reports and reproducible code/data companions for resource-bounded local AI inference and verifiable agentic communication.
+# MYCELIA | Technical reports
+
+**Matteo Manescotto** · [ORCID](https://orcid.org/0009-0000-3467-5864)
+
+Version 0.1.0 · technical reports, not peer-reviewed.
+
+- [Beyond Tokens per Second](TRACK_A/MANUSCRIPT.md) — resource-bounded evaluation of local language-model inference. [Code and data](TRACK_A/)
+- [When a token is not a byte](TRACK_B/MANUSCRIPT.md) — bounded communication and verifiable state transfer in local agentic workflows. [Code and data](TRACK_B/)
+
+Each companion contains an original recomputation script, scoped aggregate evidence, citation metadata, provenance and limitations. The reports distinguish isolated peaks from sustained task performance and byte compression from measured model-token savings.
+
+**Licensing:** original `recompute.py` files are MIT; manuscripts and original aggregate data are CC BY 4.0, as detailed in each track's licence and notice files. Third-party works retain their own licences. No exclusion by organisation.
+
+Ad majora.
