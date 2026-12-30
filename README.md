@@ -4,6 +4,19 @@
 
 Version 0.1.0 · technical reports, not peer-reviewed.
 
+## A 2021 GPU. A 305 tok/s peak. A separate million-token test.
+
+**RTX 3070 Ti · 8 GiB VRAM · 64 GiB system RAM · Windows · Basaltere v4 / Qwen-family local inference**
+
+| Highlight | Measured result |
+| :--- | :--- |
+| Short-request output peak | **304.859 tokens/s** — 455 output tokens in 1.492492 s |
+| Decode-only peak (same short request) | **387.3 tokens/s** — historically reported, not recomputed |
+| Staged long-context experiment | **1,024,329 actual prompt tokens** (1,048,576 configured ceiling); **52/52** exact retrieval/revision checks |
+| Retrieval after context reuse | **2.41 s** retrieval; 2.55 s revision, after 1,024,000 tokens were reused |
+
+These are separate historical experimental regimes, not simultaneous or sustained throughput. The long-context result uses staged construction and reuse, not a cold million-token prefill; full client wall time was 763.49 s including cooldown. Neither a world record nor general task quality is claimed. [Measurement boundaries and limitations](TRACK_A/MANUSCRIPT.md#3-results) · [Recomputation, aggregate data and provenance](TRACK_A/).
+
 - [Beyond Tokens per Second](TRACK_A/MANUSCRIPT.md) — resource-bounded evaluation of local language-model inference. [Code and data](TRACK_A/)
 - [When a token is not a byte](TRACK_B/MANUSCRIPT.md) — bounded communication and verifiable state transfer in local agentic workflows. [Code and data](TRACK_B/)
 
